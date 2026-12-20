@@ -1,0 +1,14 @@
+{"pagelen": 12, "values": [
+  {"type": "pullrequest", "id": 4, "title": "Ekran", "state": "OPEN",
+   "created_on": "2026-11-30T09:12:00.000001+00:00", "updated_on": "2026-11-30T09:13:00+00:00",
+   "source": {"branch": {"name": "feature/A-1"}}, "destination": {"branch": {"name": "develop"}}, "merge_commit": null,
+   "links": {"html": {"href": "https://bitbucket.org/team/app/pull-requests/4"}}},
+  {"type": "pullrequest", "id": 3, "title": "Eski iş", "state": "MERGED",
+   "created_on": "2026-11-29T11:00:00+00:00", "updated_on": "2026-11-30T08:00:00+00:00",
+   "source": {"branch": {"name": "feature/A-0"}}, "destination": {"branch": {"name": "develop"}}, "merge_commit": {"hash": "222222222222"},
+   "links": {"html": {"href": "https://bitbucket.org/team/app/pull-requests/3"}}},
+  {"type": "pullrequest", "id": 2, "title": "Vazgeçilen", "state": "DECLINED",
+   "created_on": "2026-11-20T11:00:00+00:00", "updated_on": "2026-11-21T08:00:00+00:00",
+   "source": {"branch": {"name": "feature/B-2"}}, "destination": {"branch": {"name": "develop"}}, "merge_commit": null,
+   "links": {"html": {"href": "https://bitbucket.org/team/app/pull-requests/2"}}}
+]}

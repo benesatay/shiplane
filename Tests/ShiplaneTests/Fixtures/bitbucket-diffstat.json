@@ -1,0 +1,4 @@
+{"pagelen": 100, "values": [
+  {"type": "diffstat", "status": "modified", "lines_added": 1, "lines_removed": 1, "old": {"path": "README.md"}, "new": {"path": "README.md"}},
+  {"type": "diffstat", "status": "removed", "lines_added": 0, "lines_removed": 4, "old": {"path": "Sources/Old.swift"}, "new": null}
+]}

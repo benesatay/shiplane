@@ -1,0 +1,4 @@
+{"pagelen": 100, "page": 1, "size": 2, "values": [
+  {"type": "workspace_access", "administrator": true, "workspace": {"type": "workspace_base", "slug": "team", "uuid": "{00000000-0000-0000-0000-000000000001}"}},
+  {"type": "workspace_access", "administrator": false, "workspace": {"type": "workspace_base", "slug": "other", "uuid": "{00000000-0000-0000-0000-000000000002}"}}
+]}

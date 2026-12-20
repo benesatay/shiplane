@@ -1,0 +1,10 @@
+{"pagelen": 100, "page": 1, "size": 3, "values": [
+  {"type": "repository", "full_name": "team/app", "name": "App", "is_private": true,
+   "updated_on": "2026-11-30T09:15:42.123456+00:00", "mainbranch": {"type": "branch", "name": "develop"},
+   "links": {"html": {"href": "https://bitbucket.org/team/app"}}},
+  {"type": "repository", "full_name": "team/docs", "name": "docs", "is_private": false,
+   "updated_on": "2026-11-29T08:00:00+00:00", "mainbranch": null,
+   "links": {"html": {"href": "https://bitbucket.org/team/docs"}}},
+  {"type": "repository", "full_name": "broken", "name": "broken", "is_private": false,
+   "updated_on": null, "links": {"html": {"href": "https://bitbucket.org/broken"}}}
+]}

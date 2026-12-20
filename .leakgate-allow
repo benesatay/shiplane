@@ -1,0 +1,1 @@
+email ^git@bitbucket\.org$  # public SSH remote format in a URL parsing test
